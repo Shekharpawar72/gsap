@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+     height: 100%;
+     width: 100%;
+ }
+
+/*  
+#page-1{
+    height: 100vh;
+    width: 100%;
+    background-color: skyblue;
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+}
+#page-2{
+    height: 100vh;
+    width: 100%;
+    background-color: lightgreen;
+     display: flex;
+    justify-content: center;    
+    align-items: center;
+    flex-direction: column;
+    gap:50px;
+}
+#page-3{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(28, 198, 158);
+     display: flex;
+    justify-content: center;    
+    align-items: center;
+}
+#page-4{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(12, 211, 251);
+     display: flex;
+    justify-content: center;    
+    align-items: center;
+}
+
+#box{
+    width: 300px;
+    height: 300px;
+    background-color: rgb(201, 107, 107);
+   
+}
+h1{
+    font-size: 50px;
+    color: rgb(179, 33, 33);
+    position: relative;
+    padding:10px ;
+}
+h2{
+     font: 50px;
+     color: rgb(135, 179, 33);
+     position: relative;
+}  */
+
+
+#pages-1{
+    height: 100vh;
+    width: 100%;
+    background-color: skyblue;
+   
+}
+
+#pages-2{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(20, 159, 41);
+    
+}
+
+#pages-3{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(224, 120, 8);
+    
+}
+
